@@ -1,26 +1,14 @@
 {
   "schemaVersion": 2,
   "datasetId": "phonie-france-radio-sia",
-  "datasetRevision": "b7c3b0b2797ebade6a0695a761c10df67ba17d5c295be758fa18a2baa1516637",
+  "datasetRevision": "9a6bc7ac2b93113cfeadd3bade0f2320ec6518795e1b45a449cd892937d1445a",
   "authority": "SIA",
-  "generatedAt": "2026-10-29T11:40:28.191797+00:00",
+  "generatedAt": "2026-11-26T15:31:08.343484+00:00",
   "generatorVersion": "DEV0.4.2.0",
   "sourceCatalogUrl": "https://www.sia.aviation-civile.gouv.fr/produits-numeriques-en-libre-disposition/les-bases-de-donnees-sia.html",
   "bootstrapRequired": false,
   "previous": {
     "relativePath": "previous/airports-fr.json",
-    "sha256": "9ea8a7c27d47a4922335554294b35998b090ec26b056bf13dc80568a1b39dda2",
-    "revision": "7203fd24fd8a537fed31b360f175931dda40ffc24064623bd35c5b9e40651786",
-    "airacCycle": "10/26",
-    "effectiveFrom": "2026-10-01T00:00:00+00:00",
-    "effectiveUntil": "2026-10-29T00:00:00+00:00",
-    "airportCount": 420,
-    "frequencyCount": 686,
-    "interactiveCount": 501,
-    "silentCount": 185
-  },
-  "current": {
-    "relativePath": "current/airports-fr.json",
     "sha256": "060245dcb0745de4ad70d8e531d97056eb4f8cca69d53ebb1c6b3d6558544d02",
     "revision": "b7c3b0b2797ebade6a0695a761c10df67ba17d5c295be758fa18a2baa1516637",
     "airacCycle": "11/26",
@@ -30,6 +18,18 @@
     "frequencyCount": 726,
     "interactiveCount": 538,
     "silentCount": 188
+  },
+  "current": {
+    "relativePath": "current/airports-fr.json",
+    "sha256": "b47f99b9aaf903d952a27e1248bac06c87581debb84c5ded8135009bd1a243e9",
+    "revision": "9a6bc7ac2b93113cfeadd3bade0f2320ec6518795e1b45a449cd892937d1445a",
+    "airacCycle": "12/26",
+    "effectiveFrom": "2026-11-26T00:00:00+00:00",
+    "effectiveUntil": "2026-12-24T00:00:00+00:00",
+    "airportCount": 420,
+    "frequencyCount": 713,
+    "interactiveCount": 526,
+    "silentCount": 187
   },
   "next": null
 }

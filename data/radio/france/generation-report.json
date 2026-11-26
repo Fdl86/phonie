@@ -1,11 +1,11 @@
 {
   "generatorVersion": "DEV0.4.2.0",
-  "cycle": "11/26",
+  "cycle": "12/26",
   "sourceKind": "SIA eAIP HTML/PDF AD 2.18 + Atlas VAC officiel (secours lorsque l'export XML direct n'est pas accessible)",
   "airportCount": 420,
-  "frequencyCount": 726,
-  "interactiveCount": 538,
-  "silentCount": 188,
+  "frequencyCount": 713,
+  "interactiveCount": 526,
+  "silentCount": 187,
   "airportsWithoutFrequency": [
     "LFAB",
     "LFAD",
@@ -278,5 +278,5 @@
     "LFYG",
     "LFYV"
   ],
-  "revision": "b7c3b0b2797ebade6a0695a761c10df67ba17d5c295be758fa18a2baa1516637"
+  "revision": "9a6bc7ac2b93113cfeadd3bade0f2320ec6518795e1b45a449cd892937d1445a"
 }
